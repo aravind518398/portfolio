@@ -25,8 +25,7 @@ const Services = ({ isDarkMode }) => {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 1, delay: 0.6 }}
         className='text-center max-w-2xl mx-auto mt-5 mb-12'>
-        I am a frontend developer from Kerala, India with 10 year of experience in multiple companies like Microsoft, Tesla and Apple.
-      </motion.p>
+Frontend developer based in Kerala, India, with hands-on experience in building performant web applications and user interfaces using modern web technologies.      </motion.p>
       <motion.div
         initial={{ opacity: 0, y: -20 }}
         whileInView={{ opacity: 1, y: 0 }}

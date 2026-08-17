@@ -11,7 +11,7 @@ function Header({isDarkMode}) {
         whileInView={{ scale: 1 }}
         transition={{ duration: 0.5, type: 'spring', stiffness: 100 }}
        >
-        <Image src={isDarkMode?assets.profile_img: assets.profile_image_white} alt='profile-pic' className='rounded-full w-32 shadow-box-image  ' />
+        <Image src={isDarkMode?assets.profile_img: assets.profile_img } alt='profile-pic' className='rounded-full w-32 shadow-box-image  ' />
       </motion.div>
       <motion.h3
         initial={{ y: -20, opacity: 0 }}
@@ -23,13 +23,16 @@ function Header({isDarkMode}) {
         initial={{ y: -30, opacity: 0 }}
         whileInView={{ y: 0, opacity: 1 }}
         transition={{ duration: 1, delay: 0.4 }}
-        className='text-3xl sm:text-6xl lg:text-[66px] '>Frontend web developer based in India.</motion.h1>
+        className='text-3xl sm:text-6xl lg:text-[66px] '>Aspiring MERN Stack Developer</motion.h1>
       <motion.p
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         transition={{ duration: 1, delay: 0.6 }}
         className='max-w-2xl mx-auto '>
-        I am a frontend developer from Kerala, India with 10 year of experience in multiple companies like Microsoft, Tesla and Apple.
+        Designing and developing user-focused web applications with React, Next.js, and modern JavaScript technologies.
+        
+
+
       </motion.p>
       <div className='flex flex-col sm:flex-row items-center gap-4 mt-4'>
         <motion.a
@@ -43,7 +46,7 @@ function Header({isDarkMode}) {
           initial={{ y: 30, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
           transition={{ duration: 1, delay: 1 }}
-          href='/sample-resume.pdf' download
+          href='/Aravind_R_Krishnan_Resume.pdf' download
           className='px-10 py-3 border rounded-full border-gray-500 flex items-center gap-2 bg-white dark:text-black'>my resume
           <Image src={assets.download_icon} alt='download-icon' className=' w-4 ' /> </motion.a>
       </div>

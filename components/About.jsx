@@ -2,7 +2,14 @@ import { assets, infoList } from '@/assets/assets'
 import Image from 'next/image'
 import React from 'react'
 import { motion } from 'motion/react'
-const toolData = [{icon:'/images/git.png',link:'https://git-scm.com/downloads'},{icon: '/images/vscode.png',link:'https://code.visualstudio.com/download'},{icon: '/images/mongodb.png',link:'https://www.mongodb.com/try/download/community'}, {icon:'/images/figma.png',link:'https://www.figma.com/downloads/'}, {icon:'/images/firebase.png', link:'https://firebase.google.com'}]
+const toolData = [
+  {icon:'/images/git.png',link:'https://git-scm.com/downloads'},
+  {icon: '/images/vscode.png',link:'https://code.visualstudio.com/download'},
+  {icon: '/images/mongodb.png',link:'https://www.mongodb.com/try/download/community'},
+  {icon:'/images/figma.png',link:'https://www.figma.com/downloads/'}, 
+  {icon:'/images/firebase.png', link:'https://firebase.google.com'},
+  {icon: '/images/tailwind.webp', link: 'https://tailwindcss.com/'}
+]
 
 function About({ isDarkMode }) {
   return (
@@ -31,15 +38,18 @@ function About({ isDarkMode }) {
           whileInView={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1 }}
           className='w-64 sm:w-80 rounded-3xl max-w-none shadow-2xl'>
-          <Image className='w-full rounded-3xl' src={isDarkMode?assets.user_image: assets.user_image_white} alt='user' />
+          <Image className='w-full rounded-3xl' src={isDarkMode?assets.user_image: assets.user_image} alt='user' />
         </motion.div>
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           transition={{ duration: 1, delay: 0.6 }}
           className='flex-1 '>
-          <p className='mb-10 max-w-2xl '>I am an experienced Frontend Developer with over a decade of professional expertise in the field. Throughout my career, I have had the
-            privilege of collabarating with prestigious organizations, contributing to their success and growth.
+          <p className='mb-10 max-w-2xl '>I am an aspiring Full Stack Developer from Kerala, India, 
+        with a strong interest in web and mobile application development. 
+        I have hands-on experience with technologies such as HTML, CSS, JavaScript, React, and Next.js. 
+        I am currently pursuing a BCA degree and continuously developing my skills in frontend and full-stack development. 
+        I am passionate about creating responsive, user-friendly applications and learning modern technologies.
           </p>
           <motion.ul
             initial={{ opacity: 0 }}

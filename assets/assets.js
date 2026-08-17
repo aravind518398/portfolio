@@ -81,26 +81,24 @@ export const assets = {
 };
 
 export const workData = [
-    {
-        title: 'Frontend project',
-        description: 'Web Design',
-        bgImage: '/work-1.png',
-    },
-    {
-        title: 'Geo based app',
-        description: 'Mobile App',
-        bgImage: '/work-2.png',
-    },
-    {
-        title: 'Photography site',
-        description: 'Web Design',
-        bgImage: '/work-3.png',
-    },
-    {
-        title: 'UI/UX designing',
-        description: 'UI/UX Design',
-        bgImage: '/work-4.png',
-    },
+  {
+    title: 'KMM College, Kumbalam',
+    description: 'College Website (Latest Project)',
+    bgImage: '/kmm-college.png',
+    link: 'https://my-college-website-two.vercel.app/',
+  },
+  {
+    title: 'St.George',
+    description: 'Event Management Website',
+    bgImage: '/stgeorge.png',
+    link: 'https://st-george-sounds-and-event-manageme-omega.vercel.app/',
+  },
+  {
+    title: 'Netflix Trailer',
+    description: 'Demo',
+    bgImage: '/netflix-trailer.png',
+    link: 'https://netflix-trailers-delta.vercel.app/',
+  },
 ]
 
 export const serviceData = [

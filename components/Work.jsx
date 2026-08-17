@@ -15,27 +15,30 @@ const Work = ({ isDarkMode }) => {
         transition={{ duration: 1, delay: 0.2 }}
         className='text-center mb-2 text-lg '>My portfolio</motion.h4>
       <motion.h2
-      initial={{ opacity: 0, y:-20 }}
-          whileInView={{ opacity: 1, y:0 }}
-          transition={{ duration: 1, delay: 0.4 }}
-      className='text-center text-5xl '>My lastest work</motion.h2>
+        initial={{ opacity: 0, y: -20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1, delay: 0.4 }}
+        className='text-center text-5xl '>My lastest work</motion.h2>
       <motion.p
-      initial={{ opacity: 0, y:-20 }}
-          whileInView={{ opacity: 1, y:0 }}
-          transition={{ duration: 1, delay: 0.6 }}
-      className='text-center max-w-2xl mx-auto mt-5 mb-12'>
-        Welcome to my web development portfolio! Explore a collection of projects showcasing my expertise in front-end development.
+        initial={{ opacity: 0, y: -20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1, delay: 0.6 }}
+        className='text-center max-w-2xl mx-auto mt-5 mb-12'>
+        Welcome to my web development portfolio! Explore a collection of projects showcasing my expertise in full-stack development.
       </motion.p>
       <motion.div
-      initial={{ opacity: 0, y:-20 }}
-          whileInView={{ opacity: 1, y:0 }}
-          transition={{ duration: 1, delay: 0.8 }}
-      className='grid grid-cols-auto my-10 gap-5 dark:text-black'>
-        {workData.map(({ title, description, bgImage }, index) => (
-          <motion.div
-          whileHover={{scale:1.05}}
-          transition={{duration:0.3}}
-          className='aspect-square bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group ' key={index} style={{ backgroundImage: `url(${bgImage})` }}>
+        initial={{ opacity: 0, y: -20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1, delay: 0.8 }}
+        className='grid grid-cols-auto my-10 gap-5 dark:text-black'>
+        {workData.map(({ title, description, bgImage, link }, index) => (
+          <motion.a
+            href={link}
+            target="_blank"
+            rel="noopener noreferrer"
+            whileHover={{ scale: 1.05 }}
+            transition={{ duration: 0.3 }}
+            className='aspect-square bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group ' key={index} style={{ backgroundImage: `url(${bgImage})` }}>
             <div className='bg-white w-10/12 rounded-md absolute 
             bottom-5 left-1/2 -translate-x-1/2 py-3 px-5 flex items-center justify-between 
             duration-500 group-hover:bottom-7'>
@@ -49,15 +52,15 @@ const Work = ({ isDarkMode }) => {
               </div>
             </div>
 
-          </motion.div>
+          </motion.a>
         ))}
       </motion.div>
 
       <motion.a
-      initial={{ opacity: 0, y:30}}
-          whileInView={{ opacity: 1, y:0}}
-          transition={{ duration: 1, delay: 0.8 }}
-      href='' className='w-max flex items-center justify-center gap-2
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1, delay: 0.8 }}
+        href='' className='w-max flex items-center justify-center gap-2
             text-gray-700 border-[0.5px] rounded-full
             border-gray-700 py-3 px-10 mx-auto my-20
             hover:bg-light-hover duration-500 dark:text-white dark:border-white dark:hover:bg-dark-hover'>Show more

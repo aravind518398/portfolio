@@ -18,7 +18,7 @@ const Footer = ({isDarkMode}) => {
             <p>© 2025 Aravind R Krishnan. All rights reserved. </p>
             <ul className='flex items-center gap-10 justify-center mt-4 sm:mt-0'>
                 <li><a target='_blank' href='https://github.com/aravind518398'>GitHub</a></li>
-                <li><a target='_blank' href='https://www.instagram.com/aravindrkrishnan280?igsh=MW1maDVvaWNlMWYwNA=='>Instagram</a></li>
+                <li><a target='_blank' href='https://www.instagram.com/aravind.r.krishnan/?__pwa=1'>Instagram</a></li>
                 <li><a target='_blank' href='https://x.com/Aravind518398'>Twitter</a></li>
             </ul>
         </div>
