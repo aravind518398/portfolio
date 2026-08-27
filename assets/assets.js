@@ -84,19 +84,19 @@ export const workData = [
   {
     title: 'KMM College, Kumbalam',
     description: 'College Website (Latest Project)',
-    bgImage: '/kmm-college.png',
+    bgImage: '/kmm-college.webp',
     link: 'https://my-college-website-two.vercel.app/',
   },
   {
     title: 'St.George',
     description: 'Event Management Website',
-    bgImage: '/stgeorge.png',
+    bgImage: '/stgeorge.webp',
     link: 'https://st-george-sounds-and-event-manageme-omega.vercel.app/',
   },
   {
     title: 'Netflix Trailer',
     description: 'Demo',
-    bgImage: '/netflix-trailer.png',
+    bgImage: '/netflix-trailer.webp',
     link: 'https://netflix-trailers-delta.vercel.app/',
   },
 ]
