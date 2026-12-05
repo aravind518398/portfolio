@@ -60,7 +60,7 @@ function About({ isDarkMode }) {
               <motion.li key={index}
                 whileHover={{ scale: 1.05 }}
                 className='border-[0.5px] border-gray-400 rounded-xl p-6 cursor-pointer
-                 hover:bg-[#fcf4ff] hover:-translate-y-1 duration-500 hover:shadow-black
+                 hover:bg-[#f9f9f9] hover:-translate-y-1 duration-500 hover:shadow-black
                   dark:border-white dark:hover:shadow-white dark:hover:bg-dark-hover/50'>
                 <Image src={isDarkMode ? iconDark : icon} alt={title} className='w-7 mt-3' />
                 <h3 className='my-4 font-semibold text-gray-700 dark:text-white'>{title}</h3>

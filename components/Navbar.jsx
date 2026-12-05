@@ -24,9 +24,6 @@ function Navbar({ isDarkMode, setIsDarkMode }) {
 
   return (
     <>
-      <div className="fixed top-0 right-0 w-11/12 -z-10 translate-y-[-80%] dark:hidden">
-        <Image src={assets.header_bg_color} alt='header-bg-color' className='w-full' />
-      </div>
       <nav className={`w-full fixed px-5 lg:px-8 xl:px-[8%] py-4 flex items-center justify-between z-50 ${isScroll ? "bg-white/50 backdrop-blur-lg shadow-sm dark:bg-dark-theme dark:shadow-white/20 " : ""}`}>
         <a href="#top">
           <Image src={isDarkMode ? assets.logo_dark : assets.logo} alt="logo" className="w-28 cursor-pointer mr-14" />
@@ -35,7 +32,7 @@ function Navbar({ isDarkMode, setIsDarkMode }) {
           rounded-full px-12 py-3 ${isScroll ? "" : "bg-white shadow-sm bg-opacity-50 dark:border dark:border-white/50 dark:bg-transparent"}  `}>
           <li><a href="#top" >Home</a></li>
           <li><a href="#about" >About</a></li>
-          <li><a href="#services" >Services</a></li>
+          {/* <li><a href="#services" >Services</a></li> */}
           <li><a href="#work" >My Work</a></li>
           <li><a href="#contact">Contact me</a></li>
         </ul>
@@ -59,7 +56,7 @@ function Navbar({ isDarkMode, setIsDarkMode }) {
           </div>
           <li><a href="#top" onClick={closeMenu}>Home</a></li>
           <li><a href="#about" onClick={closeMenu} >About</a></li>
-          <li><a href="#services" onClick={closeMenu}>Services</a></li>
+          {/* <li><a href="#services" onClick={closeMenu}>Services</a></li> */}
           <li><a href="#work" onClick={closeMenu} >My Work</a></li>
           <li><a href="#contact" onClick={closeMenu}>Contact me</a></li>
         </ul>

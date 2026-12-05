@@ -1,4 +1,5 @@
 import { Outfit, Ovo } from "next/font/google";
+
 import "./globals.css";
 
 const outfit = Outfit({
@@ -14,6 +15,9 @@ const ovo = Ovo({
 export const metadata = {
   title: "Portfolio - Aravind R Krishnan",
   description: "My personal portfolio built with Next.js",
+  icons: {
+    icon: 'favicon.png', 
+  },
 };
 
 export default function RootLayout({ children }) {

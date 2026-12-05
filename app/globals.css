@@ -10,7 +10,6 @@
  --color-light-hover: #fcf4ff;
  --color-dark-hover:#202020;
   --grid-template-columns-auto: repeat(auto-fit, minmax(200px, 1fr));
-  --background-image-footer-img: url('/footer-bg-color.png');
   --color-dark-theme:#131313;
   
 }
