@@ -15,7 +15,7 @@ const toolData = [
 
 function About({ isDarkMode }) {
   return (
-    <motion.div id='about' className='w-full px-[21%] py-10 scroll-mt-20'
+    <motion.div id='about' className='w-full min-w-0 px-5 py-10 scroll-mt-20 sm:px-10 lg:px-[12%] xl:px-[21%]'
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1 }}
       transition={{ duration: 0.5 }}
@@ -29,25 +29,25 @@ function About({ isDarkMode }) {
         initial={{ y: -20, opacity: 0 }}
         whileInView={{ y: 0, opacity: 1 }}
         transition={{ duration: 1, delay: 0.4 }}
-        className='text-center text-5xl '>About me</motion.h2>
+        className='text-center text-4xl sm:text-5xl'>About me</motion.h2>
       <motion.div
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         transition={{ duration: 0.5 }}
-        className='flex  w-full flex-col lg:flex-row items-center gap-20 my-20  '>
+        className='flex w-full min-w-0 flex-col items-center gap-10 my-12 lg:flex-row lg:items-start lg:gap-16 lg:my-20'>
         <motion.div
           initial={{ opacity: 0, scale: 0.9 }}
           whileInView={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1 }}
-          className='w-64 sm:w-80 rounded-3xl max-w-none shadow-2xl'>
+          className='w-56 max-w-full rounded-3xl shadow-2xl sm:w-80'>
           <Image className='w-full rounded-3xl' src={isDarkMode?assets.user_image: assets.user_image} alt='user' />
         </motion.div>
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           transition={{ duration: 1, delay: 0.6 }}
-          className='flex-1 '>
-          <p className='mb-10 max-w-2xl '>I am an aspiring Full Stack Developer from Kerala, India, 
+          className='w-full min-w-0 flex-1'>
+          <p className='mb-8 max-w-2xl break-words sm:mb-10'>I am an aspiring Full Stack Developer from Kerala, India, 
         with a strong interest in web and mobile application development. 
         I have hands-on experience with technologies such as HTML, CSS, JavaScript, React, and Next.js. 
         I am currently pursuing a BCA degree and continuously developing my skills in frontend and full-stack development. 
@@ -57,11 +57,11 @@ function About({ isDarkMode }) {
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             transition={{ duration: 1, delay: 0.8 }}
-            className='grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-2xl'>
+            className='grid w-full max-w-2xl grid-cols-1 gap-4 sm:grid-cols-3 sm:gap-6'>
             {infoList.map(({ icon, iconDark, title, description }, index) => (
               <motion.li key={index}
                 whileHover={{ scale: 1.05 }}
-                className='border-[0.5px] border-gray-400 rounded-xl p-6 cursor-pointer
+                className='min-w-0 border-[0.5px] border-gray-400 rounded-xl p-5 sm:p-6 cursor-pointer
                  hover:bg-[#f9f9f9] hover:-translate-y-1 duration-500 hover:shadow-black
                   dark:border-white dark:hover:shadow-white dark:hover:bg-dark-hover/50'>
                 <Image src={isDarkMode ? iconDark : icon} alt={title} className='w-7 mt-3' />
@@ -82,7 +82,7 @@ function About({ isDarkMode }) {
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             transition={{ duration: 1, delay: 1 }}
-            className='flex items-center gap-3 sm:gap-5'>
+            className='flex flex-wrap items-center gap-3 sm:gap-5'>
             {toolData.map(({icon,link}, index) => (
               <li
                 
