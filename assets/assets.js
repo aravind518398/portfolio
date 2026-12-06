@@ -19,7 +19,7 @@ import mail_icon from './mail_icon.png';
 import mail_icon_dark from './mail_icon_dark.png';
 import profile_img from './profile-img.png';
 import download_icon from './download-icon.png';
-
+import git_hub_logo from './github-logo.svg';
 import moon_icon from './moon_icon.png';
 import sun_icon from './sun_icon.png';
 import arrow_icon from './arrow-icon.png';
@@ -59,7 +59,7 @@ export const assets = {
     mail_icon_dark,
     profile_img,
     download_icon,
-
+    git_hub_logo,
     moon_icon,
     sun_icon,
     arrow_icon,
@@ -113,5 +113,5 @@ export const infoList = [
 ];
 
 export const toolsData = [
-    assets.git, assets.mongodb, assets.firebase, assets.figma, assets.vscode
+    assets.git, assets.mongodb, assets.firebase, assets.figma, assets.vscode, assets.git_hub_logo
 ];

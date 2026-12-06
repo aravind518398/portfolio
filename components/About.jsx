@@ -6,9 +6,11 @@ const toolData = [
   {icon:'/images/git.png',link:'https://git-scm.com/downloads'},
   {icon: '/images/vscode.png',link:'https://code.visualstudio.com/download'},
   {icon: '/images/mongodb.png',link:'https://www.mongodb.com/try/download/community'},
+  {icon: '/images/nextjs-icon.svg', link:'https://nextjs.org/'},
   {icon:'/images/figma.png',link:'https://www.figma.com/downloads/'}, 
   {icon:'/images/firebase.png', link:'https://firebase.google.com'},
-  {icon: '/images/tailwind.webp', link: 'https://tailwindcss.com/'}
+  {icon: '/images/github-logo.svg', link:'https://github.com/aravind518398'},
+  {icon: '/images/tailwind.webp', link: 'https://tailwindcss.com/'}, 
 ]
 
 function About({ isDarkMode }) {
@@ -88,7 +90,7 @@ function About({ isDarkMode }) {
                    border-gray-400 rounded-lg cursor-pointer hover:-translate-y-1 duration-500 
                    hover:shadow-black ' key={index}>
                 <a href={link} target='_blank'><Image src={icon} alt='tool' width={20}
-                  height={20} className='w-5 sm:w-7' /></a>
+                  height={20} className={`w-5 sm:w-7 ${index === 6 || index === 3 ? "dark:invert" : ""}`} /></a>
               </li>
             ))}
           </motion.ul>

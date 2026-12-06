@@ -19,7 +19,7 @@ const Footer = ({isDarkMode}) => {
             <ul className='flex items-center gap-10 justify-center mt-4 sm:mt-0'>
                 <li><a target='_blank' href='https://github.com/aravind518398'>GitHub</a></li>
                 <li><a target='_blank' href='https://www.instagram.com/arvnd_rk_/?__pwa=1'>Instagram</a></li>
-                <li><a target='_blank' href='https://x.com/Aravind518398'>Twitter</a></li>
+                <li><a target='_blank' href='https://www.linkedin.com/in/aravind-r-krishnan-042901372/'>LinkedIn</a></li>
             </ul>
         </div>
     </div>
